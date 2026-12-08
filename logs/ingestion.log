@@ -600,3 +600,5 @@
 2026-12-06 08:23:06,617 - INFO - Ingestion successful | Date: 2026-12-05 | Records: 500 | File: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/raw/2026/12/05/transactions.csv
 2026-12-07 09:13:23,597 - INFO - Starting ingestion for 2026-12-06
 2026-12-07 09:13:23,620 - INFO - Ingestion successful | Date: 2026-12-06 | Records: 500 | File: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/raw/2026/12/06/transactions.csv
+2026-12-08 11:29:10,759 - INFO - Starting ingestion for 2026-12-07
+2026-12-08 11:29:10,871 - INFO - Ingestion successful | Date: 2026-12-07 | Records: 500 | File: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/raw/2026/12/07/transactions.csv
