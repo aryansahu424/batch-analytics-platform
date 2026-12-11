@@ -608,3 +608,5 @@ Trying to import the above resulted in these errors:
 2026-12-09 12:09:54,815 - INFO - Transformation successful | Initial Records: 500 | Final Records: 500 | Output: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/processed/2026/12/08/cleaned_transactions.parquet
 2026-12-10 14:56:08,544 - INFO - Starting transformation for 2026-12-09
 2026-12-10 14:56:08,564 - INFO - Transformation successful | Initial Records: 500 | Final Records: 500 | Output: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/processed/2026/12/09/cleaned_transactions.parquet
+2026-12-11 15:57:06,889 - INFO - Starting transformation for 2026-12-10
+2026-12-11 15:57:06,914 - INFO - Transformation successful | Initial Records: 500 | Final Records: 500 | Output: /home/runner/work/batch-analytics-platform/batch-analytics-platform/data/processed/2026/12/10/cleaned_transactions.parquet
